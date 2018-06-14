@@ -1,4 +1,4 @@
-  module with functions that simplify the work with the analyzed response (processed) as it is returned by function 'listenBot' of module helperPuppeteer.  
+  Module with functions that simplify the work with the analyzed response (processed) as it is returned by function 'listenBot' of module helperPuppeteer.  
 
  * getText(botResponse): Obtains text of a botResponse object. Returns a string.
 
