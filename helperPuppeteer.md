@@ -48,4 +48,4 @@ Here, the most important function and hence the most attractive to developers to
 >
 >                   {number} - time: time it took the bot to show bottom buttons.
 >
->                   {Array[ElementHandle]} - Array of elements, each one correspondant with each button added to the DOM. 
+>                   {Array[Object]} - Array of Object, each one correspondant with each button added to the DOM. 
