@@ -1,0 +1,3 @@
+Main function of the repository, where the magic takes place. According to users requirements, it can be modified to satisfy them. 
+
+It starts by checking if it has been launched from a simple script or from a server for having a visual representation of the analysis. Once this has been done, the analysis starts, getting the basic info of the chatbot in Messenger, the existence of initial button is checked, the utility of the initial message is processed, if a help response is provided and it is useful is analyzed, approximate percentage of emojis and multimedia items used, average time of response to all messages sent to him, and a comparison between button press and message with the button's text send.  
