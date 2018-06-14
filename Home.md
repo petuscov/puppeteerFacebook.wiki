@@ -6,6 +6,6 @@ This is a project whose intention is help developers to have a quick analysis of
 To get started, clone this project, run `npm install` in order to install dependencies (like chromium, required packages, etc). 
 
 Once this has been done, you have to modify the file _credentials.js_, and insert the credentials of a registered and functional Messenger account. 
-> (DISCLAIMER: Neither this repository and his owner take responsibility of accounts banned for spam detection, this shouldnt happen and has not been registered by making a normal use of this tool, but is a possibility that is real).
+> (DISCLAIMER: Neither this repository and his owner take responsibility of accounts banned for spam detection, this shouldn't happen and has not been registered by making a normal use of this tool, but it is a possibility that is real).
 
 Then, you can either run `npm run analyze [botName]` if you want a simple analysis, or `npm run visual_analysis [botName]` if you want to have the information that is being collected about the chatbot in real time.
